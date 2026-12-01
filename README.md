@@ -1,7 +1,9 @@
 <img width="1349" height="819" alt="IMG_20261123_031326" src="https://github.com/user-attachments/assets/20627154-5c8a-49d4-8f5a-6e565e883158" />
 <img width="1349" height="1124" alt="IMG_20261123_031414" src="https://github.com/user-attachments/assets/25324d46-ef6d-493c-9a81-0c487dfbc7f1" />
 
- AI-Texture-Pipeline-Nosana
+ AI-Texture-Pipeline-Nosana<img width="1366" height="643" alt="Screenshot 2026-12-02 at 00-59-03 Unsaved Workflow - ComfyUI" src="https://github.com/user-attachments/assets/682904b4-6e5e-48ba-9e98-639b714c2cf6" />
+<img width="1366" height="643" alt="Screenshot 2026-12-02 at 00-58-47 Unsaved Workflow - ComfyUI" src="https://github.com/user-attachments/assets/428d5569-6913-4cf8-b165-c99773ba5e45" />
+
 Eachone Information Channel optimized 3D game pipelines by running AI texture generation on Nosana's GPU network and storing assets on Arweave. Cut cloud compute costs by 70% with fast procedural rendering and immutable asset storage for modern game studios
  Decentralized AI Texture Pipeline for 3D Games
 
