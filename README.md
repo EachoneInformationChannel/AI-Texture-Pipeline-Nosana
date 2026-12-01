@@ -25,11 +25,11 @@ An end-to-end decentralized solution for generating 4K PBR textures using Nosana
 
 ## 🚀 Decentralized Compute Setup (Nosana)
 
-Our AI Texture Pipeline is deployed on **Nosana Decentralized GPU Infrastructure** using an **NVIDIA 4090 GPU**.
+Our AI Texture Pipeline is deployed on **Nosana Decentralized GPU Infrastructure** using an **NVIDIA GeForce RTX 3060 / 3060 Ti GPU**.
 
 - **Deployment Name:** `neon-rush-3d-endless-speed-challenge-texture-pipeline`
 - **Deployment Strategy:** Simple (1 Hour Timeout)
-- **Container Environment:** PyTorch 2.0.0 / Jupyter
+- **Container Environment:** ComfyUI (`SD15-comfy` / `v1-5-pruned-emaonly.safetensors`)
 - **Active Deployment Link:** https://deploy.nosana.com/deployments/2tsRNfgVzByCfUgghmdiarK8sNmbXmjn51z3emtCVc1F
 
 ### 📸 Active Deployment Proof
@@ -39,10 +39,10 @@ Our AI Texture Pipeline is deployed on **Nosana Decentralized GPU Infrastructure
 
 Executing GPU container via `nosana-cli deployment create`
 
-* **Execution Status:** ACTIVE
-* **Container:** `nosana/runner-pbr-texture-gen:latest`
-* **Result:** Generated Diffuse, Normal, & Roughness Maps
-* **Storage:** Uploaded to Arweave via Irys
+- **Execution Status:** ACTIVE
+- **Container:** ComfyUI (`SD15-comfy` / `v1-5-pruned-emaonly.safetensors`)
+- **Result:** Generated Diffuse, Normal, & Roughness Maps
+- **Storage:** Uploaded to Arweave via Irys
 
 📖 **Complete Case Study**
 Read our full architecture details on HackerNoon:
@@ -69,8 +69,8 @@ Read our full architecture details on HackerNoon:
 ---
 
 ### 📖 Full Case Study & Documentation
-* **HackerNoon Article:** [How We Built an AI Texture Pipeline for 3D Games With Nosana and Arweave](https://hackernoon.com/how-we-built-an-ai-texture-pipeline-for-3d-games-with-nosana-and-arweave?hl=ur-IN)
-* **Audio Podcast:** [Listen on Transistor.fm](https://share.transistor.fm/s/dd14ad80)
+- **HackerNoon Article:** [How We Built an AI Texture Pipeline for 3D Games With Nosana and Arweave](https://hackernoon.com/how-we-built-an-ai-texture-pipeline-for-3d-games-with-nosana-and-arweave?hl=ur-IN)
+- **Audio Podcast:** [Listen on Transistor.fm](https://share.transistor.fm/s/dd14ad80)
 
 ---
 
@@ -79,20 +79,20 @@ Read our full architecture details on HackerNoon:
 
 Executing GPU container via `nosana-cli deployment create`:
 
-* **Execution Status:** ACTIVE
-* **Container:** `nosana/runner-pbr-texture-gen:latest`
-* **Result:** Generated Diffuse, Normal, & Roughness Maps (4K PBR)
-* **Storage:** Uploaded to Arweave via Irys
+- **Execution Status:** ACTIVE
+- **Container:** ComfyUI (`SD15-comfy` / `v1-5-pruned-emaonly.safetensors`)
+- **Result:** Generated Diffuse, Normal, & Roughness Maps (4K PBR)
+- **Storage:** Uploaded to Arweave via Irys
 
 ---
 
 ### 🔄 Pipeline Architecture
 
-* **[Unity / 3D Asset]**
-  * ⬇️
-* **[Nosana GPU Node (RTX 4090)]** ──> *(Renders 4K PBR Maps)*
-  * ⬇️
-* **[Arweave Storage via Irys]** ──> *(Permanent Decentralized Storage)*
+- **[Unity / 3D Asset]**
+  - ⬇️
+- **[Nosana GPU Node (RTX 3060 / RTX 3060 Ti)]** ──> *(Renders 4K PBR Maps)*
+  - ⬇️
+- **[Arweave Storage via Irys]** ──> *(Permanent Decentralized Storage)*
 
 ---
 
@@ -105,9 +105,9 @@ Executing GPU container via `nosana-cli deployment create`:
 | **Pipeline** | Manual Export | **Automated Web3 Native** |
 ### 💡 Why Nosana? (ROI & Key Advantages)
 
-* **70%+ Cost Savings:** Reduced GPU rendering costs from ~$1.20/hour (AWS/GCP) to **$0.32/hour**.
-* **Instant GPU Availability:** Instant access to NVIDIA RTX 4090 nodes for fast 4K procedural texture generation.
-* **Web3 Native Integration:** Direct, seamless asset pipeline with Arweave (via Irys) for permanent decentralized storage.
+- **70%+ Cost Savings:** Reduced GPU rendering costs from ~$1.20/hour (AWS/GCP) to **$0.32/hour**.
+- **Instant GPU Availability:** Instant access to NVIDIA GeForce RTX 3060 / RTX 3060 Ti nodes for ComfyUI texture generation.
+- **Web3 Native Integration:** Direct, seamless asset pipeline with Arweave (via Irys) for permanent decentralized storage.
 
 ## ⚡ Quick Start & Reproduction
 
@@ -136,7 +136,7 @@ Our pipeline generates high-fidelity PBR (Physically Based Rendering) texture ma
 ## 📊 Business ROI & Key Metrics
 
 - **Cost Efficiency:** Over **70% GPU cost reduction** ($0.32/hr on Nosana vs ~$1.20/hr on traditional cloud like AWS/GCP).
-- **Instant Scaling:** Zero cold-start latency with direct Docker container deployment on NVIDIA RTX 4090 instances.
+- **Instant Scaling:** Zero cold-start latency with direct ComfyUI execution on NVIDIA GeForce RTX 3060 / RTX 3060 Ti instances.
 - **Web3 Native:** Fully automated pipeline connecting Decentralized Compute (Nosana) with Decentralized Storage (Arweave).
 
 ---
@@ -151,11 +151,11 @@ Our pipeline generates high-fidelity PBR (Physically Based Rendering) texture ma
 
 This project has been successfully deployed and verified on the decentralized **Nosana GPU Network** using a live ComfyUI inference pipeline.
 
-* **Nosana Job ID:** `5L2FKP8LWAJbQWEMk5HFT5XqR7yAUnQP7EiwjaQE2frU`
-* **Deployment Reference:** `EDmLSUFM...L7HbeK`
-* **Compute Node:** NVIDIA GeForce RTX 3060 / 3060 Ti
-* **Execution Framework:** ComfyUI (`SD15-comfy` container on Nosana)
-* **Blockchain Verification:** Confirmed on Solana (Solscan)
+- **Nosana Job ID:** `5L2FKP8LWAJbQWEMk5HFT5XqR7yAUnQP7EiwjaQE2frU`
+- **Deployment Reference:** `EDmLSUFM...L7HbeK`
+- **Compute Node:** NVIDIA GeForce RTX 3060 / 3060 Ti
+- **Execution Framework:** ComfyUI (`SD15-comfy` container on Nosana)
+- **Blockchain Verification:** Confirmed on Solana (Solscan)
 
 ## 📜 License & Open Source
 
